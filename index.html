@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ostro — Guiding consumers and clinicians to the best treatment, faster"
+    />
+    <meta name="keywords" content="Ostro, healthcare, medical, landing" />
+    <meta name="author" content="Ваше Имя" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>OSTRO — Healthcare Landing</title>
+  </head>
+  <body>
+    <!-- шапка сайта -->
+    <header class="main-header">
+      <div class="page-box">
+        <div class="logo-text">OSTRO</div>
+        <nav>
+          <ul class="nav-menu" role="list">
+            <li>
+              <a href="#about" class="nav-item nav-item--active">About</a>
+            </li>
+            <li><a href="#products" class="nav-item">Products</a></li>
+            <li><a href="#team" class="nav-item">Team</a></li>
+            <li><a href="#contacts" class="nav-item">Contacts</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- блок 1: позиционирование relative + absolute -->
+      <section class="hero-block">
+        <img src="hero-bg.png" alt="Врач в белом халате" class="hero-bg-img" />
+        <h1 class="hero-heading">
+          Guiding consumers and clinicians to the best treatment, faster
+        </h1>
+        <div class="hero-text-box">
+          <p class="hero-para">
+            Ostro creates informative connections between those who make
+            medicines and those who take them.
+          </p>
+          <a href="#products" class="btn-see-products">See products</a>
+        </div>
+      </section>
+      <!-- блок 2: flexbox разметка -->
+      <section class="about-block" id="about">
+        <div class="page-box">
+          <div class="about-flex-container">
+            <div class="about-left-col">
+              <h2>ABOUT</h2>
+              <p>
+                Today, consumers and healthcare providers (HCPs) are bombarded
+                with information about new healthcare treatment options. And for
+                life sciences brands, it can be hard to cut through the noise.
+              </p>
+              <p>
+                But with Ostro, it's easy to amplify your brand message, build
+                trust, and drive meaningful engagement.
+              </p>
+            </div>
+            <div class="about-right-col">
+              <img src="about-phone.png" alt="Телефон с приложением Ostro" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- блок 3: grid разметка и flex внутри карточек -->
+      <section class="products-block" id="products">
+        <div class="page-box">
+          <h2 class="products-heading">Products</h2>
+          <div class="products-grid-box">
+            <!-- карточка 1 -->
+            <article class="prod-card">
+              <div class="prod-card-img">
+                <img src="product-navigate.png" alt="Ostro Navigate" />
+              </div>
+              <div class="prod-card-body">
+                <div class="prod-card-text">
+                  <h3 class="prod-card-title">Navigate</h3>
+                  <p class="prod-card-desc">
+                    Ostro Navigate boosts consumer engagement with an
+                    easy-to-implement, personalized 1:1 healthcare experience.
+                  </p>
+                </div>
+                <a href="#" class="btn-learn">Learn more</a>
+              </div>
+            </article>
+            <!-- карточка 2 -->
+            <article class="prod-card">
+              <div class="prod-card-img">
+                <img src="product-attribute.png" alt="Ostro Attribute" />
+              </div>
+              <div class="prod-card-body">
+                <div class="prod-card-text">
+                  <h3 class="prod-card-title">Attribute</h3>
+                  <p class="prod-card-desc">
+                    Ostro Attribute connects brand marketing campaigns and
+                    consumer online activity to clinical outcomes.
+                  </p>
+                </div>
+                <a href="#" class="btn-learn">Learn more</a>
+              </div>
+            </article>
+            <!-- карточка 3 -->
+            <article class="prod-card">
+              <div class="prod-card-img">
+                <img src="product-measure.png" alt="Ostro Measure" />
+              </div>
+              <div class="prod-card-body">
+                <div class="prod-card-text">
+                  <h3 class="prod-card-title">Measure</h3>
+                  <p class="prod-card-desc">
+                    Ostro Measure delivers real-time analytics and performance
+                    insights across all your marketing channels.
+                  </p>
+                </div>
+                <a href="#" class="btn-learn">Learn more</a>
+              </div>
+            </article>
+            <!-- карточка 4 -->
+            <article class="prod-card">
+              <div class="prod-card-img">
+                <img src="product-engage.png" alt="Ostro Engage" />
+              </div>
+              <div class="prod-card-body">
+                <div class="prod-card-text">
+                  <h3 class="prod-card-title">Engage</h3>
+                  <p class="prod-card-desc">
+                    Ostro Engage powers multichannel patient communication
+                    programs helping brands build meaningful relationships.
+                  </p>
+                </div>
+                <a href="#" class="btn-learn">Learn more</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer
+      style="background: #000; color: #fff; padding: 40px 0; text-align: center"
+    >
+      <div class="page-box">
+        <p>© 2026 OSTRO. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
